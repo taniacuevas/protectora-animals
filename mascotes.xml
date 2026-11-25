@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="mascotes.xslt"?>
+<registre_veterinari>
+  <mascotes>
+    <mascota id="MAS-101" sexe="Mascle" tipus_cabell="Curt">
+      <xip>941000012345678</xip>
+      <nom>Max</nom>
+      <data_naixement>2022-03-15</data_naixement>
+      <pedigree>true</pedigree>
+      <pes_kg>9.4</pes_kg>
+      <color>Marro</color>
+      <foto>img/max.jpg</foto>
+      <propietari>
+        <nom>Marta</nom>
+        <cognom>Puig Ferrer</cognom>
+        <adreca>
+          <carrer>Carrer de Provenca</carrer>
+          <numero>245</numero>
+          <pis>3r 2a</pis>
+          <codi_postal>08008</codi_postal>
+          <poblacio>Barcelona</poblacio>
+          <provincia>Barcelona</provincia>
+        </adreca>
+        <email>marta.puig@example.com</email>
+        <telefons>
+          <telefon>600111222</telefon>
+          <telefon>934567890</telefon>
+        </telefons>
+      </propietari>
+      <vacunes>
+        <vacuna laboratori="LabVet">
+          <nom>Rabia</nom>
+          <data_administracio>2026-03-20</data_administracio>
+          <data_propera>2027-03-20</data_propera>
+        </vacuna>
+        <vacuna laboratori="PharmaPet">
+          <nom>Parvovirosi</nom>
+          <data_administracio>2026-03-20</data_administracio>
+          <data_propera>2027-03-20</data_propera>
+        </vacuna>
+      </vacunes>
+    </mascota>
+    <mascota id="MAS-102" sexe="Femella" tipus_cabell="Llarg">
+      <xip>941000023456789</xip>
+      <nom>Luna</nom>
+      <data_naixement>2020-02-14</data_naixement>
+      <pedigree>true</pedigree>
+      <pes_kg>29.8</pes_kg>
+      <foto>img/luna.jpg</foto>
+      <propietari>
+        <nom>Jordi</nom>
+        <cognom>Vidal Soler</cognom>
+        <adreca>
+          <carrer>Avinguda Diagonal</carrer>
+          <numero>512</numero>
+          <codi_postal>08019</codi_postal>
+          <poblacio>Barcelona</poblacio>
+          <provincia>Barcelona</provincia>
+        </adreca>
+        <email>jordi.vidal@example.com</email>
+        <telefons>
+          <telefon>611222333</telefon>
+        </telefons>
+      </propietari>
+      <vacunes>
+        <vacuna>
+          <nom>Tetanus</nom>
+          <data_administracio>2026-02-03</data_administracio>
+          <data_propera>2027-02-03</data_propera>
+        </vacuna>
+      </vacunes>
+    </mascota>
+    <mascota id="MAS-103" sexe="Mascle" tipus_cabell="Arrissat">
+      <xip>941000034567890</xip>
+      <nom>Rocky</nom>
+      <data_naixement>2022-11-05</data_naixement>
+      <pedigree>false</pedigree>
+      <pes_kg>6.2</pes_kg>
+      <color>Blanc</color>
+      <foto>img/rocky.jpg</foto>
+      <propietari>
+        <nom>Laura</nom>
+        <cognom>Roca Mas</cognom>
+        <adreca>
+          <carrer>Carrer Major</carrer>
+          <numero>18</numero>
+          <pis>1r</pis>
+          <codi_postal>08201</codi_postal>
+          <poblacio>Sabadell</poblacio>
+          <provincia>Barcelona</provincia>
+        </adreca>
+        <email>laura.roca@example.com</email>
+        <telefons>
+          <telefon>622333444</telefon>
+          <telefon>937654321</telefon>
+          <telefon>699888777</telefon>
+        </telefons>
+      </propietari>
+      <vacunes />
+    </mascota>
+    <mascota id="MAS-104" sexe="Femella" tipus_cabell="Curt">
+      <xip>941000045678901</xip>
+      <nom>Lola</nom>
+      <data_naixement>2021-05-12</data_naixement>
+      <pedigree>false</pedigree>
+      <pes_kg>4.1</pes_kg>
+      <color>Negre</color>
+      <foto>img/lola.jpg</foto>
+      <propietari>
+        <nom>Pere</nom>
+        <cognom>Camps Roig</cognom>
+        <adreca>
+          <carrer>Carrer d'Arago</carrer>
+          <numero>90</numero>
+          <pis>4t 1a</pis>
+          <codi_postal>08015</codi_postal>
+          <poblacio>Barcelona</poblacio>
+          <provincia>Barcelona</provincia>
+        </adreca>
+        <email>pere.camps@example.com</email>
+        <telefons>
+          <telefon>633444555</telefon>
+        </telefons>
+      </propietari>
+      <vacunes>
+        <vacuna laboratori="LabVet">
+          <nom>Grip felina</nom>
+          <data_administracio>2026-05-15</data_administracio>
+          <data_propera>2027-05-15</data_propera>
+        </vacuna>
+        <vacuna>
+          <nom>Leucemia felina</nom>
+          <data_administracio>2026-05-15</data_administracio>
+          <data_propera>2027-05-15</data_propera>
+        </vacuna>
+      </vacunes>
+    </mascota>
+  </mascotes>
+  <visites>
+    <visita id="VIS-501" mascota_id="MAS-101">
+      <data_visita>2026-03-20</data_visita>
+      <motiu>Revisio anual i vacunacio</motiu>
+      <diagnostic>Animal sa i amb pes adequat</diagnostic>
+      <tractament>Vacunacio contra la rabia i la parvovirosi</tractament>
+      <alta>true</alta>
+    </visita>
+    <visita id="VIS-502" mascota_id="MAS-102">
+      <data_visita>2026-02-03</data_visita>
+      <motiu>Mala alenada i acumulacio de tartar</motiu>
+      <diagnostic>Gingivitis lleu amb tartar dental</diagnostic>
+      <tractament>Neteja de dents sota anestesia i antiseptic bucal durant 7 dies</tractament>
+      <alta>false</alta>
+    </visita>
+    <visita id="VIS-503" mascota_id="MAS-102">
+      <data_visita>2026-02-17</data_visita>
+      <motiu>Control postoperatori de la neteja dental</motiu>
+      <diagnostic>Genives cicatritzades correctament</diagnostic>
+      <tractament>Cap tractament</tractament>
+      <alta>true</alta>
+    </visita>
+    <visita id="VIS-504" mascota_id="MAS-103">
+      <data_visita>2026-04-08</data_visita>
+      <motiu>Picor persistent i perdua de pel</motiu>
+      <diagnostic>Dermatitis alergica</diagnostic>
+      <tractament>Xampu medicat i antihistaminic durant 10 dies</tractament>
+      <alta>false</alta>
+    </visita>
+    <visita id="VIS-505" mascota_id="MAS-104">
+      <data_visita>2026-05-15</data_visita>
+      <motiu>Vacunacio anual</motiu>
+      <diagnostic>Animal sa</diagnostic>
+      <tractament>Vacunes de la grip felina i de la leucemia felina</tractament>
+      <alta>true</alta>
+    </visita>
+  </visites>
+</registre_veterinari>

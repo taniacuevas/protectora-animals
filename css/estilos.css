@@ -1,0 +1,525 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #EFEFEF;
+    color: #2C2C2A;
+    font-family: Calibri, 'Gill Sans', 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Lora', Georgia, serif;
+    color: #2C2C2A;
+    font-weight: 600;
+}
+
+header {
+    background-color: #58534A;
+    color: #EFEFEF;
+    padding: 1rem 0;
+    box-shadow: 0 2px 8px rgba(44, 44, 42, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.contenidor-header {
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+}
+
+.logo {
+    height: 48px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+header h1 {
+    color: #EFEFEF;
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #EFEFEF;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+nav a:hover {
+    background-color: #A19B91;
+    color: #2C2C2A;
+}
+
+nav a.actiu {
+    background-color: #A0724E;
+    color: #EFEFEF;
+    font-weight: bold;
+}
+
+.hero {
+    background: linear-gradient(135deg, #58534A 0%, #2C2C2A 100%);
+    color: #EFEFEF;
+    text-align: center;
+    padding: 4.5rem 1.5rem;
+    border-bottom: 5px solid #A0724E;
+}
+
+.hero-contingut {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.hero h2 {
+    color: #EFEFEF;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #D2C9BD;
+    margin-bottom: 2rem;
+}
+
+.boto-principal {
+    display: inline-block;
+    background-color: #A0724E;
+    color: #EFEFEF;
+    text-decoration: none;
+    padding: 0.85rem 1.8rem;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.boto-principal:hover {
+    background-color: #8a6040;
+    transform: translateY(-2px);
+}
+
+.boto-secundari {
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #58534A;
+    color: #EFEFEF;
+    text-decoration: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: background-color 0.25s ease;
+}
+
+.boto-secundari:hover {
+    background-color: #A0724E;
+}
+
+.contenidor {
+    max-width: 1150px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    flex: 1;
+}
+
+.capcalera-seccio {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 3rem auto;
+}
+
+.capcalera-seccio h2,
+.seccio-missio h2,
+.seccio-esdeveniments h2 {
+    font-size: 2rem;
+    color: #58534A;
+    margin-bottom: 0.75rem;
+}
+
+.seccio-missio {
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.intro-missio {
+    max-width: 750px;
+    margin: 0 auto 2.5rem auto;
+    font-size: 1.1rem;
+}
+
+.graella-valors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.targeta-valor {
+    background-color: #D2C9BD;
+    padding: 2rem 1.5rem;
+    border-radius: 12px;
+    border-top: 4px solid #A0724E;
+    text-align: left;
+}
+
+.targeta-valor h3 {
+    color: #2C2C2A;
+    margin-bottom: 0.6rem;
+    font-size: 1.35rem;
+}
+
+.seccio-esdeveniments h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.llista-esdeveniments {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.esdeveniment {
+    background-color: #FFFFFF;
+    border: 1px solid #D2C9BD;
+    border-radius: 10px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.data-esdeveniment {
+    background-color: #A0724E;
+    color: #EFEFEF;
+    min-width: 75px;
+    height: 75px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Lora', Georgia, serif;
+}
+
+.data-esdeveniment .dia {
+    font-size: 1.6rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.data-esdeveniment .mes {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    margin-top: 0.2rem;
+}
+
+.info-esdeveniment h3 {
+    color: #58534A;
+    margin-bottom: 0.3rem;
+}
+
+.info-esdeveniment small {
+    display: block;
+    margin-top: 0.5rem;
+    color: #58534A;
+    font-weight: bold;
+}
+
+.graella-adopcio {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.targeta-animal {
+    background-color: #FFFFFF;
+    border: 1px solid #D2C9BD;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 10px rgba(44, 44, 42, 0.06);
+    transition: transform 0.25s ease;
+}
+
+.targeta-animal:hover {
+    transform: translateY(-4px);
+}
+
+.targeta-animal img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    background-color: #D2C9BD;
+}
+
+.info-animal {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.titol-animal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+}
+
+.titol-animal h3 {
+    font-size: 1.45rem;
+    color: #58534A;
+}
+
+.etiqueta-edat {
+    background-color: #D2C9BD;
+    color: #2C2C2A;
+    padding: 0.2rem 0.7rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.caracteristiques {
+    list-style: none;
+    margin-bottom: 1rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid #EFEFEF;
+    font-size: 0.95rem;
+}
+
+.info-animal p {
+    flex: 1;
+}
+
+.graella-histories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.targeta-historia {
+    background-color: #FFFFFF;
+    border: 1px solid #D2C9BD;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(44, 44, 42, 0.06);
+}
+
+.targeta-historia img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    background-color: #D2C9BD;
+}
+
+.contingut-historia {
+    padding: 1.5rem;
+}
+
+.contingut-historia h3 {
+    color: #58534A;
+    font-size: 1.35rem;
+    margin-bottom: 0.25rem;
+}
+
+.data-adopcio {
+    display: inline-block;
+    font-size: 0.9rem;
+    color: #A0724E;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.contingut-historia blockquote {
+    background-color: #EFEFEF;
+    border-left: 4px solid #A0724E;
+    padding: 1rem;
+    border-radius: 0 8px 8px 0;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.autor-testimoni {
+    font-weight: bold;
+    color: #58534A;
+    text-align: right;
+}
+
+.graella-fitxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+    gap: 2rem;
+}
+
+.fitxa-veterinaria {
+    background-color: #FFFFFF;
+    border: 1px solid #D2C9BD;
+    border-radius: 12px;
+    padding: 1.8rem;
+    box-shadow: 0 3px 10px rgba(44, 44, 42, 0.06);
+}
+
+.fitxa-capcalera {
+    display: flex;
+    align-items: center;
+    gap: 1.3rem;
+    padding-bottom: 1.2rem;
+    border-bottom: 2px solid #D2C9BD;
+    margin-bottom: 1.2rem;
+}
+
+.fitxa-capcalera img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #A0724E;
+    background-color: #D2C9BD;
+}
+
+.etiqueta-id {
+    background-color: #58534A;
+    color: #EFEFEF;
+    font-size: 0.8rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.fitxa-titol h3 {
+    font-size: 1.6rem;
+    color: #2C2C2A;
+    margin: 0.2rem 0;
+}
+
+.xip {
+    font-size: 0.95rem;
+    color: #58534A;
+}
+
+.fitxa-dades,
+.fitxa-vacunes,
+.fitxa-visites {
+    margin-bottom: 1.3rem;
+}
+
+.fitxa-veterinaria h4 {
+    color: #A0724E;
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+    border-bottom: 1px solid #EFEFEF;
+    padding-bottom: 0.3rem;
+}
+
+.fitxa-dades ul,
+.fitxa-vacunes ul {
+    list-style: none;
+}
+
+.fitxa-dades li {
+    padding: 0.2rem 0;
+}
+
+.fitxa-vacunes li {
+    background-color: #EFEFEF;
+    padding: 0.6rem 0.9rem;
+    border-radius: 6px;
+    margin-bottom: 0.5rem;
+    border-left: 3px solid #58534A;
+}
+
+.targeta-visita {
+    background-color: #EFEFEF;
+    padding: 0.9rem;
+    border-radius: 8px;
+    margin-bottom: 0.7rem;
+    border-left: 4px solid #A0724E;
+}
+
+.visita-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.estat-alta {
+    background-color: #58534A;
+    color: #EFEFEF;
+    padding: 0.15rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.82rem;
+    font-weight: bold;
+}
+
+.estat-seguiment {
+    background-color: #A0724E;
+    color: #EFEFEF;
+    padding: 0.15rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.82rem;
+    font-weight: bold;
+}
+
+.sense-dades {
+    font-style: italic;
+    color: #A19B91;
+}
+
+footer {
+    background-color: #2C2C2A;
+    color: #D2C9BD;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: auto;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+    .graella-fitxes {
+        grid-template-columns: 1fr;
+    }
+
+    .esdeveniment {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
